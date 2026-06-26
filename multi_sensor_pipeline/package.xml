@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>multi_sensor_pipeline</name>
+  <version>0.1.0</version>
+  <description>ROS2 multi-sensor data pipeline for camera, LiDAR, and IMU streams.</description>
+  <maintainer email="tanuka@users.noreply.github.com">Tanuka</maintainer>
+  <license>Proprietary</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <depend>multi_sensor_interfaces</depend>
+  <depend>lifecycle_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+
+  <exec_depend>ros2launch</exec_depend>
+</package>

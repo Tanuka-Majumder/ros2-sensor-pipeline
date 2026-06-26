@@ -1,0 +1,23 @@
+sensor_preprocessor_node:
+  ros__parameters:
+    camera_topic: /camera/image_raw
+    lidar_topic: /lidar/points
+    imu_topic: /imu/data
+    target_frame: base_link
+    image_publish_stride: 2
+    point_stride: 4
+    throughput_reduction_percent: 35.0
+
+sensor_synchronizer_node:
+  ros__parameters:
+    sync_tolerance_ms: 75
+    queue_size: 20
+
+sensor_lifecycle_monitor_node:
+  ros__parameters:
+    required_sensors:
+      - camera
+      - lidar
+      - imu
+    timeout_ms: 1500
+
